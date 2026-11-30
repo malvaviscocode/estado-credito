@@ -12,7 +12,8 @@
     "7": "11 de noviembre"
   },
   "pagosFaltantes": [
-    2
+    2,
+    8
   ],
   "pagoAtrasado": true,
   "pagoAtrasadoNum": "",
