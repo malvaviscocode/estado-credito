@@ -1,19 +1,19 @@
 {
-  "pagoActual": 8,
-  "fechaPago": "15 de noviembre",
+  "pagoActual": 9,
+  "fechaPago": "30 de noviembre",
   "montoPagar": 2693.75,
-  "saldoActual": 70037.5,
+  "saldoActual": 67343.75,
   "fechasPagos": {
     "1": "30 de julio",
     "3": "31 de agosto",
     "4": "17 de septiembre",
     "5": "09 de octubre",
     "6": "19 de octubre",
-    "7": "11 de noviembre"
+    "7": "11 de noviembre",
+    "8": "16 de diciembre"
   },
   "pagosFaltantes": [
-    2,
-    8
+    2
   ],
   "pagoAtrasado": true,
   "pagoAtrasadoNum": "",
